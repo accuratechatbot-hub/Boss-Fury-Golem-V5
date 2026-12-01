@@ -1,0 +1,9 @@
+{
+  "entity.furygolem.fury_golem": "Fury Golem",
+  "item.furygolem.fury_golem_spawn_egg": "Fury Golem Spawn Egg (Standalone)",
+  "item.furygolem.fury_core": "Fury Core",
+  "item.furygolem.fury_core.desc": "The still-burning heart of the Fury Golem.",
+  "item.furygolem.fury_golem_godhood_spawner": "Fury Golem Spawner (Godhood)",
+  "item.furygolem.fury_golem_godhood_spawner.desc": "Summons the real Godhood Fury Golem. Needs GodhoodCore.",
+  "message.furygolem.need_godhood": "The Godhood Fury Golem needs the GodhoodCore mod (and its Viltrumite Flight mod) installed."
+}
